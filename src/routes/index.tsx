@@ -119,7 +119,7 @@ function Index() {
               B.Tech · Year 1 · Portfolio
             </p>
             <h1 className="text-5xl font-bold leading-[1.02] text-foam sm:text-6xl">
-              Aarav Rathi
+              Yuvraj Soni
             </h1>
             <p className="mt-3 text-lg font-medium text-aqua">
               School of Computing · Auresh Institute of Technology
