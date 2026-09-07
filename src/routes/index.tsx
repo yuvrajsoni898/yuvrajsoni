@@ -77,6 +77,31 @@ function GokuBackdrop() {
 }
 
 function Index() {
+  const navigate = useNavigate();
+  const [powering, setPowering] = useState(false);
+  const armed = useRef(false);
+
+  useEffect(() => {
+    if (powering) return;
+    const onScroll = () => {
+      const atBottom =
+        window.innerHeight + window.scrollY >= document.body.scrollHeight - 40;
+      if (!atBottom) {
+        armed.current = false;
+        return;
+      }
+      if (armed.current) return;
+      armed.current = true;
+      setPowering(true);
+    };
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, [powering]);
+
+  const goNext = useCallback(() => {
+    navigate({ to: "/power" });
+  }, [navigate]);
+
   return (
     <div
       className="relative min-h-screen w-full overflow-hidden font-display"
