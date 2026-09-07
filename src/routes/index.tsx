@@ -25,36 +25,9 @@ export const Route = createFileRoute("/")({
   component: Index,
 });
 
-const EYES = [
-  { left: "43.5%", top: "42.5%" },
-  { left: "56.5%", top: "42.5%" },
-];
-
 function GokuBackdrop() {
-  const wrapRef = useRef<HTMLDivElement>(null);
-  const [offset, setOffset] = useState({ x: 0, y: 0 });
-
-  useEffect(() => {
-    const onMove = (e: MouseEvent) => {
-      const el = wrapRef.current;
-      if (!el) return;
-      const r = el.getBoundingClientRect();
-      const cx = r.left + r.width / 2;
-      const cy = r.top + r.height * 0.42;
-      const dx = e.clientX - cx;
-      const dy = e.clientY - cy;
-      const dist = Math.hypot(dx, dy) || 1;
-      const max = 7;
-      const k = Math.min(dist, 400) / 400;
-      setOffset({ x: (dx / dist) * max * k, y: (dy / dist) * max * k });
-    };
-    window.addEventListener("mousemove", onMove);
-    return () => window.removeEventListener("mousemove", onMove);
-  }, []);
-
   return (
     <div
-      ref={wrapRef}
       className="pointer-events-none fixed left-1/2 top-1/2 z-0 aspect-square w-[min(120vh,120vw)] -translate-x-1/2 -translate-y-1/2 opacity-25"
       aria-hidden="true"
     >
@@ -65,18 +38,6 @@ function GokuBackdrop() {
         height={1024}
         className="h-full w-full object-contain mix-blend-screen"
       />
-      {EYES.map((eye, i) => (
-        <span
-          key={i}
-          className="absolute size-[1.6%] rounded-full bg-brand shadow-[0_0_18px_4px_rgba(45,212,191,0.7)]"
-          style={{
-            left: eye.left,
-            top: eye.top,
-            transform: `translate(calc(-50% + ${offset.x}px), calc(-50% + ${offset.y}px))`,
-            transition: "transform 120ms ease-out",
-          }}
-        />
-      ))}
     </div>
   );
 }
@@ -158,10 +119,8 @@ function Index() {
                 height={816}
                 className="aspect-square w-full rounded-full object-cover"
               />
-            </div>
-            <div className="absolute bottom-2 right-2 rounded-full border border-glow/30 bg-glow/15 px-3 py-1 font-mono text-[10px] uppercase tracking-[0.2em] text-glow">
-              Eyes track cursor
-            </div>
+          </div>
+        
           </div>
         </section>
 
