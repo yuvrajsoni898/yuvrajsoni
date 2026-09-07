@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import gokuImg from "@/assets/goku.jpg";
-import profileAsset from "@/assets/profile-duo.png.asset.json";
+import profileAsset from "@/assets/profile-yuvraj.jpg.asset.json";
 const profileImg = profileAsset.url;
 
 export const Route = createFileRoute("/")({
