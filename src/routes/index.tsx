@@ -1,5 +1,6 @@
-import { useEffect, useState } from "react";
-import { createFileRoute } from "@tanstack/react-router";
+import { useCallback, useEffect, useRef, useState } from "react";
+import { createFileRoute, useNavigate } from "@tanstack/react-router";
+import { SuperSaiyanTransition } from "@/components/SuperSaiyanTransition";
 import gokuImg from "@/assets/goku.jpg";
 import profileAsset from "@/assets/profile-yuvraj.jpg.asset.json";
 const profileImg = profileAsset.url;
