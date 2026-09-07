@@ -1,3 +1,4 @@
+import { useEffect, useState } from "react";
 import { createFileRoute } from "@tanstack/react-router";
 import gokuImg from "@/assets/goku.jpg";
 import profileAsset from "@/assets/profile-yuvraj.jpg.asset.json";
