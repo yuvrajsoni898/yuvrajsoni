@@ -271,7 +271,16 @@ function Index() {
             </div>
           </div>
         </section>
+
+        <div className="mt-14 flex flex-col items-center gap-2 text-center">
+          <span className="font-mono text-[10px] uppercase tracking-[0.3em] text-glow">
+            Scroll down to power up
+          </span>
+          <span className="animate-bounce text-2xl text-foam/60">↓</span>
+        </div>
       </main>
+
+      {powering && <SuperSaiyanTransition onDone={goNext} />}
     </div>
   );
 }
