@@ -1,5 +1,6 @@
-import { useEffect, useState } from "react";
-import { createFileRoute } from "@tanstack/react-router";
+import { useCallback, useEffect, useRef, useState } from "react";
+import { createFileRoute, useNavigate } from "@tanstack/react-router";
+import { SuperSaiyanTransition } from "@/components/SuperSaiyanTransition";
 import gokuImg from "@/assets/goku.jpg";
 import profileAsset from "@/assets/profile-yuvraj.jpg.asset.json";
 const profileImg = profileAsset.url;
@@ -76,6 +77,31 @@ function GokuBackdrop() {
 }
 
 function Index() {
+  const navigate = useNavigate();
+  const [powering, setPowering] = useState(false);
+  const armed = useRef(false);
+
+  useEffect(() => {
+    if (powering) return;
+    const onScroll = () => {
+      const atBottom =
+        window.innerHeight + window.scrollY >= document.body.scrollHeight - 40;
+      if (!atBottom) {
+        armed.current = false;
+        return;
+      }
+      if (armed.current) return;
+      armed.current = true;
+      setPowering(true);
+    };
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, [powering]);
+
+  const goNext = useCallback(() => {
+    navigate({ to: "/power" });
+  }, [navigate]);
+
   return (
     <div
       className="relative min-h-screen w-full overflow-hidden font-display"
@@ -245,7 +271,16 @@ function Index() {
             </div>
           </div>
         </section>
+
+        <div className="mt-14 flex flex-col items-center gap-2 text-center">
+          <span className="font-mono text-[10px] uppercase tracking-[0.3em] text-glow">
+            Scroll down to power up
+          </span>
+          <span className="animate-bounce text-2xl text-foam/60">↓</span>
+        </div>
       </main>
+
+      {powering && <SuperSaiyanTransition onDone={goNext} />}
     </div>
   );
 }
