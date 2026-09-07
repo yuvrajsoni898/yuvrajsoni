@@ -52,60 +52,39 @@ export function SuperSaiyanTransition({ onDone }: { onDone: () => void }) {
           />
         ))}
 
-        {/* the fighter */}
-        <svg
-          viewBox="0 0 200 300"
-          className="absolute left-1/2 top-1/2 h-[68vmin] -translate-x-1/2 -translate-y-1/2"
-          style={{ filter: `drop-shadow(0 0 26px ${aura})` }}
+        {/* Goku charging up, then bursting into Super Saiyan */}
+        <div
+          className="absolute left-1/2 top-1/2 aspect-square w-[min(78vh,78vw)] -translate-x-1/2 -translate-y-1/2"
+          style={{
+            transform: `translate(-50%, -50%) scale(${gold ? 1.08 : 0.94})`,
+            transition: "transform 500ms ease-out",
+          }}
         >
-          <defs>
-            <linearGradient id="ssGi" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stopColor="#ff9f1a" />
-              <stop offset="100%" stopColor="#e2620b" />
-            </linearGradient>
-            <linearGradient id="ssHairGold" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stopColor="#fff6c9" />
-              <stop offset="60%" stopColor="#ffd54a" />
-              <stop offset="100%" stopColor="#ffa412" />
-            </linearGradient>
-          </defs>
-
-          {/* legs */}
-          <path d="M84 196 l-8 74 h16 l10 -56 8 56 h16 l-8 -74z" fill="url(#ssGi)" />
-          {/* torso */}
-          <path d="M78 120 q22 -10 44 0 l8 78 q-30 10 -60 0z" fill="url(#ssGi)" />
-          {/* belt */}
-          <rect x="76" y="164" width="48" height="12" rx="3" fill="#1d4ed8" opacity="0.85" />
-          {/* arms clenched down */}
-          <path d="M78 124 l-20 42 8 22 12 -6 -4 -20 12 -28z" fill="url(#ssGi)" />
-          <path d="M122 124 l20 42 -8 22 -12 -6 4 -20 -12 -28z" fill="url(#ssGi)" />
-          {/* neck + head */}
-          <rect x="94" y="98" width="12" height="14" fill="#f3c08a" />
-          <ellipse cx="100" cy="86" rx="22" ry="25" fill="#f3c08a" />
-          {/* eyes */}
-          <ellipse cx="92" cy="84" rx="3" ry="4" fill={gold ? "#1f7a5a" : "#0b3b38"} />
-          <ellipse cx="108" cy="84" rx="3" ry="4" fill={gold ? "#1f7a5a" : "#0b3b38"} />
-          <path d="M84 76 l14 4 M116 76 l-14 4" stroke="#0b3b38" strokeWidth="3" strokeLinecap="round" />
-          {/* mouth - shouting */}
-          <ellipse cx="100" cy="98" rx="7" ry="6" fill="#5b1f1f" />
-
-          {/* hair: black -> gold */}
-          {!gold && (
-            <path
-              className="ss-hair-out"
-              d="M100 58 l-10 -18 -2 16 -14 -14 2 18 -14 -6 8 16 q30 -14 60 0 l8 -16 -14 6 2 -18 -14 14 -2 -16z"
-              fill="#12100f"
-            />
-          )}
-          {gold && (
-            <path
-              className="ss-hair-in"
-              d="M100 34 l-9 -26 -6 22 -16 -26 -1 28 -20 -18 8 26 -20 -6 14 22 q34 -18 70 0 l14 -22 -20 6 8 -26 -20 18 -1 -28 -16 26 -6 -22z"
-              fill="url(#ssHairGold)"
-              style={{ transformOrigin: "100px 60px" }}
-            />
-          )}
-        </svg>
+          <img
+            src={gokuImg}
+            alt=""
+            width={1024}
+            height={1024}
+            className="absolute inset-0 h-full w-full object-contain"
+            style={{
+              opacity: gold ? 0 : 1,
+              transition: "opacity 350ms ease-in",
+              filter: "brightness(0.85) saturate(0.8)",
+            }}
+          />
+          <img
+            src={gokuSsjImg}
+            alt=""
+            width={1024}
+            height={1024}
+            className="absolute inset-0 h-full w-full object-contain"
+            style={{
+              opacity: gold ? 1 : 0,
+              transition: "opacity 350ms ease-out",
+              filter: "brightness(1.25) saturate(1.3) drop-shadow(0 0 40px #ffd54a)",
+            }}
+          />
+        </div>
 
         {/* lightning bolts once gold */}
         {gold &&
