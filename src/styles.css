@@ -252,3 +252,42 @@
 @utility ss-rise { animation: ssRise 1.1s ease-in infinite; }
 @utility ss-goku { animation: ssGoku 1.7s ease-in forwards; }
 @utility ss-ring { animation: ssRing 1.2s ease-out infinite; }
+
+/* ---- Transformation figure ---- */
+@keyframes ssFlame {
+  0% { transform: translate(-50%, 0) scaleY(0.8) scaleX(1); opacity: 0.85; }
+  50% { transform: translate(-50%, -6%) scaleY(1.25) scaleX(0.88); opacity: 1; }
+  100% { transform: translate(-50%, 0) scaleY(0.8) scaleX(1); opacity: 0.85; }
+}
+@keyframes ssHairIn {
+  0% { opacity: 0; transform: translateY(6px) scale(0.9); }
+  100% { opacity: 1; transform: translateY(0) scale(1); }
+}
+@keyframes ssHairOut {
+  0% { opacity: 1; }
+  100% { opacity: 0; }
+}
+@keyframes ssBolt {
+  0%, 100% { opacity: 0; }
+  6% { opacity: 1; }
+  14% { opacity: 0; }
+  40% { opacity: 0; }
+  46% { opacity: 1; }
+  52% { opacity: 0; }
+}
+@keyframes ssDebris {
+  0% { transform: translateY(0) rotate(0deg); opacity: 0; }
+  25% { opacity: 1; }
+  100% { transform: translateY(-70vh) rotate(320deg); opacity: 0; }
+}
+@keyframes ssGlowPulse {
+  0%, 100% { opacity: 0.35; transform: translate(-50%, -50%) scale(1); }
+  50% { opacity: 0.8; transform: translate(-50%, -50%) scale(1.15); }
+}
+
+@utility ss-flame { animation: ssFlame 0.5s ease-in-out infinite; }
+@utility ss-hair-in { animation: ssHairIn 0.45s ease-out both; }
+@utility ss-hair-out { animation: ssHairOut 0.45s ease-out both; }
+@utility ss-bolt { animation: ssBolt 1.1s linear infinite; }
+@utility ss-debris { animation: ssDebris 1.3s ease-in infinite; }
+@utility ss-glow-pulse { animation: ssGlowPulse 0.9s ease-in-out infinite; }
