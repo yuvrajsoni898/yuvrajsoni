@@ -1,4 +1,6 @@
 import { useEffect, useState } from "react";
+import gokuImg from "@/assets/goku.jpg";
+import gokuSsjImg from "@/assets/goku-ssj.jpg";
 
 const SPARKS = Array.from({ length: 22 }, (_, i) => ({
   left: 3 + ((i * 41) % 94),
