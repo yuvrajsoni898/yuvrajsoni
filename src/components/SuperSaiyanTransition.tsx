@@ -1,6 +1,5 @@
 import { useEffect, useState } from "react";
-import gokuImg from "@/assets/goku.jpg";
-import gokuSsjImg from "@/assets/goku-ssj.jpg";
+import { GokuFigure } from "@/components/GokuFigure";
 
 const SPARKS = Array.from({ length: 22 }, (_, i) => ({
   left: 3 + ((i * 41) % 94),
@@ -56,36 +55,13 @@ export function SuperSaiyanTransition({ onDone }: { onDone: () => void }) {
 
         {/* Goku charging up, then bursting into Super Saiyan */}
         <div
-          className="absolute left-1/2 top-1/2 aspect-square w-[min(78vh,78vw)] -translate-x-1/2 -translate-y-1/2"
+          className="absolute left-1/2 top-1/2 h-[min(70vh,110vw)] w-[min(46vh,74vw)]"
           style={{
             transform: `translate(-50%, -50%) scale(${gold ? 1.08 : 0.94})`,
             transition: "transform 500ms ease-out",
           }}
         >
-          <img
-            src={gokuImg}
-            alt=""
-            width={1024}
-            height={1024}
-            className="absolute inset-0 h-full w-full object-contain"
-            style={{
-              opacity: gold ? 0 : 1,
-              transition: "opacity 350ms ease-in",
-              filter: "brightness(0.85) saturate(0.8)",
-            }}
-          />
-          <img
-            src={gokuSsjImg}
-            alt=""
-            width={1024}
-            height={1024}
-            className="absolute inset-0 h-full w-full object-contain"
-            style={{
-              opacity: gold ? 1 : 0,
-              transition: "opacity 350ms ease-out",
-              filter: "brightness(1.25) saturate(1.3) drop-shadow(0 0 40px #ffd54a)",
-            }}
-          />
+          <GokuFigure gold={gold} />
         </div>
 
         {/* lightning bolts once gold */}
