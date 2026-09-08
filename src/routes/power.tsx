@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import gokuImg from "@/assets/goku.jpg";
+import { GokuGoldBackdrop } from "@/components/GokuGoldBackdrop";
 
 export const Route = createFileRoute("/power")({
   head: () => ({
