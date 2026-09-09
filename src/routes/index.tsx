@@ -155,9 +155,25 @@ function Index() {
         </section>
 
         <section id="about" className="mt-8">
-          <div className="mb-6 flex items-center gap-4">
-            <h2 className="text-2xl font-semibold text-foam">About the fun side</h2>
+          <div className="mb-4 flex items-center gap-4">
+            <h2 className="text-2xl font-semibold text-foam">About me</h2>
             <span className="h-px flex-1 bg-gradient-to-r from-glow/40 to-transparent" />
+          </div>
+          <div className="mb-6 rounded-2xl border border-glow/15 bg-foam/5 p-5 backdrop-blur-sm">
+            <p className="leading-relaxed text-foam/75">
+              Hey guyss, Yuvraj Soni this side. I am a motivated and enthusiastic B.Tech
+              first-year student at JECRC University, Jaipur, with a strong interest in
+              technology, programming, and problem-solving. As I begin my engineering
+              journey, I am focused on developing a strong foundation in technical concepts
+              while continuously improving my practical skills.
+            </p>
+            <p className="mt-3 leading-relaxed text-foam/75">
+              I enjoy learning new technologies, working on programming projects, and
+              exploring innovative ideas. I am a quick learner, adaptable, and committed to
+              developing both my technical and communication skills. My goal is to gain
+              valuable industry exposure, work on meaningful projects, and build a
+              successful career in the technology field.
+            </p>
           </div>
           <div className="grid gap-4 sm:grid-cols-3">
             {[
