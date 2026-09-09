@@ -89,6 +89,23 @@ function Index() {
         </nav>
       </header>
 
+      <div className="fixed left-4 top-24 z-20 flex flex-col gap-2">
+        <a
+          href="/resume.pdf"
+          download="Yuvraj_Soni_Resume.pdf"
+          className="glass-ring rounded-xl px-4 py-2 font-mono text-[11px] uppercase tracking-[0.2em] text-glow transition hover:bg-glow/10"
+        >
+          ⬇ Resume
+        </a>
+        <a
+          href="/certificate.pdf"
+          download="Yuvraj_Soni_Certificate.pdf"
+          className="glass-ring rounded-xl px-4 py-2 font-mono text-[11px] uppercase tracking-[0.2em] text-glow transition hover:bg-glow/10"
+        >
+          ⬇ Certificate
+        </a>
+      </div>
+
       <main className="relative z-10 mx-auto max-w-6xl px-6 pb-24">
         <section
           id="home"
