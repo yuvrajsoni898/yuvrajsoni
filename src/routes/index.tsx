@@ -8,17 +8,17 @@ const profileImg = profileAsset.url;
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Aarav Rathi — B.Tech 1st Year Portfolio" },
+      { title: "Yuvraj Soni — B.Tech 1st Year Portfolio" },
       {
         name: "description",
         content:
-          "Personal portfolio of Aarav Rathi, a first-year B.Tech student: intro, hobbies, favourite games and social links.",
+          "Personal portfolio of Yuvraj Soni, a first-year B.Tech student: intro, hobbies, favourite games and social links.",
       },
-      { property: "og:title", content: "Aarav Rathi — B.Tech 1st Year Portfolio" },
+      { property: "og:title", content: "Yuvraj Soni — B.Tech 1st Year Portfolio" },
       {
         property: "og:description",
         content:
-          "Personal portfolio of Aarav Rathi, a first-year B.Tech student: intro, hobbies, favourite games and social links.",
+          "Personal portfolio of Yuvraj Soni, a first-year B.Tech student: intro, hobbies, favourite games and social links.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -74,7 +74,7 @@ function Index() {
           <div className="grid size-9 place-items-center rounded-full bg-glow/20 font-mono text-sm text-glow">
             AR
           </div>
-          <span className="font-medium tracking-wide text-foam/90">Aarav Rathi</span>
+          <span className="font-medium tracking-wide text-foam/90">Yuvraj Soni</span>
         </div>
         <nav className="hidden items-center gap-8 font-mono text-xs uppercase tracking-[0.2em] text-foam/60 sm:flex">
           <a className="transition hover:text-glow" href="#home">
@@ -109,7 +109,7 @@ function Index() {
               interfaces, a few hackathons, and a portfolio that keeps moving like water.
             </p>
             <div className="mt-7 flex flex-wrap gap-3">
-              {["Computer Science", "Web Dev", "Anime & games"].map((t) => (
+              {["Computer Science", "web", "Anime & games"].map((t) => (
                 <span
                   key={t}
                   className="rounded-full border border-glow/20 bg-foam/5 px-4 py-2 text-sm text-foam/80"
@@ -127,7 +127,7 @@ function Index() {
             <div className="glass-ring relative grid size-72 place-items-center p-3 sm:size-80">
               <img
                 src={profileImg}
-                alt="Portrait of Aarav Rathi"
+                alt="Portrait of Yuvraj Soni"
                 width={816}
                 height={816}
                 className="aspect-square w-full rounded-full object-cover"
