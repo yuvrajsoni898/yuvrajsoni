@@ -24,9 +24,9 @@ export const Route = createFileRoute("/power")({
 });
 
 const SKILLS = [
-  { name: "HTML & CSS", level: 80 },
-  { name: "JavaScript", level: 65 },
-  { name: "React", level: 55 },
+  { name: "HTML & CSS", level: 20 },
+  { name: "JavaScript", level: 20 },
+  { name: "React", level: "2-" },
   { name: "Python", level: 60 },
   { name: "C Programming", level: 70 },
 ];
