@@ -213,7 +213,7 @@ function Index() {
             <span className="h-px flex-1 bg-gradient-to-r from-glow/40 to-transparent" />
           </div>
           <div className="rounded-3xl border border-glow/15 bg-foam/5 p-6 backdrop-blur-sm">
-            <div className="grid gap-4 sm:grid-cols-3">
+            <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
               {[
                 {
                   code: "IG",
@@ -235,6 +235,13 @@ function Index() {
                   handle: "yuvraj_soni898",
                   href: "https://snapchat.com/",
                   tone: "text-ember bg-ember/15",
+                },
+                {
+                  code: "GH",
+                  name: "GitHub",
+                  handle: "yuvrajsoni-08",
+                  href: "https://github.com/yuvrajsoni-08",
+                  tone: "text-foam bg-foam/10",
                 },
               ].map((s) => (
                 <a
