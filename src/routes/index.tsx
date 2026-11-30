@@ -72,7 +72,7 @@ function Index() {
       <header className="relative z-10 mx-auto flex max-w-6xl items-center justify-between px-8 py-6">
         <div className="flex items-center gap-3">
           <div className="grid size-9 place-items-center rounded-full bg-glow/20 font-mono text-sm text-glow">
-            AR
+            YS
           </div>
           <span className="font-medium tracking-wide text-foam/90">Yuvraj Soni</span>
         </div>
