@@ -239,14 +239,14 @@ function Index() {
                 {
                   code: "GH",
                   name: "GitHub",
-                  handle: "github.com/yuvrajsoni-08",
+                  handle: "github.com/yuvrajsoni898",
                   href: "https://github.com/yuvrajsoni-08",
                   tone: "text-foam bg-foam/10",
                 },
                 {
                   code: "▲",
                   name: "Vercel",
-                  handle: "vercel.com",
+                  handle: "vercel.com/yuvrajsoni898",
                   href: "https://vercel.com/",
                   tone: "text-glow bg-glow/15",
                 },
