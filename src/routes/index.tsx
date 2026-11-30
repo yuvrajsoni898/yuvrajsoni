@@ -83,6 +83,12 @@ function Index() {
           <a className="transition hover:text-glow" href="#about">
             About
           </a>
+          <a className="transition hover:text-glow" href="#education">
+            Education
+          </a>
+          <a className="transition hover:text-glow" href="#achievements">
+            Achievements
+          </a>
           <a className="transition hover:text-glow" href="#connect">
             Connect
           </a>
@@ -119,7 +125,7 @@ function Index() {
               Yuvraj Soni
             </h1>
             <p className="mt-3 text-lg font-medium text-aqua">
-              School of Computing · Auresh Institute of Technology
+              B.Tech · JECRC University, Jaipur
             </p>
             <p className="mt-5 max-w-md leading-relaxed text-foam/70">
               First-year engineering student building small, curious things — clean
@@ -154,7 +160,7 @@ function Index() {
           </div>
         </section>
 
-        <section id="about" className="mt-8">
+        <section id="about" className="mt-8 min-h-[70svh] py-8">
           <div className="mb-4 flex items-center gap-4">
             <h2 className="text-2xl font-semibold text-foam">About me</h2>
             <span className="h-px flex-1 bg-gradient-to-r from-glow/40 to-transparent" />
@@ -204,6 +210,60 @@ function Index() {
                 <p className="mt-1 text-sm text-foam/60">{c.text}</p>
               </div>
             ))}
+          </div>
+        </section>
+
+        <section
+          id="education"
+          className="relative mt-8 flex min-h-[70svh] flex-col justify-center py-12"
+        >
+          <div className="mb-8 flex items-center gap-4">
+            <div>
+              <p className="mb-2 font-mono text-[10px] uppercase tracking-[0.25em] text-glow">
+                02 / Education
+              </p>
+              <h2 className="text-3xl font-semibold text-foam">Where I’m learning</h2>
+            </div>
+            <span className="h-px flex-1 bg-gradient-to-r from-glow/40 to-transparent" />
+          </div>
+          <div className="grid gap-8 lg:grid-cols-[0.8fr_1.2fr]">
+            <p className="max-w-md leading-relaxed text-foam/70">
+              My engineering journey is taking shape through curiosity, consistent
+              practice, and the foundations I’m building in my first year.
+            </p>
+            <div className="border-l border-glow/40 pl-6 sm:pl-8">
+              <p className="font-mono text-xs uppercase tracking-[0.2em] text-glow">
+                Current studies
+              </p>
+              <h3 className="mt-3 text-2xl font-semibold text-foam">
+                JECRC University
+              </h3>
+              <p className="mt-2 text-aqua">B.Tech · First year</p>
+              <p className="mt-1 text-sm text-foam/55">Jaipur, India</p>
+            </div>
+          </div>
+        </section>
+
+        <section
+          id="achievements"
+          className="relative mt-8 flex min-h-[70svh] flex-col justify-center py-12"
+        >
+          <div className="mb-8 flex items-center gap-4">
+            <div>
+              <p className="mb-2 font-mono text-[10px] uppercase tracking-[0.25em] text-glow">
+                03 / Achievements
+              </p>
+              <h2 className="text-3xl font-semibold text-foam">Milestones</h2>
+            </div>
+            <span className="h-px flex-1 bg-gradient-to-r from-glow/40 to-transparent" />
+          </div>
+          <div className="max-w-3xl border-y border-glow/20 py-8 sm:py-10">
+            <p className="text-xl font-medium text-aqua">A space for the wins ahead.</p>
+            <p className="mt-3 max-w-2xl leading-relaxed text-foam/70">
+              I’m building my skills one project at a time. Verified projects,
+              certificates, awards, and event milestones will be added here as I earn
+              them.
+            </p>
           </div>
         </section>
 
