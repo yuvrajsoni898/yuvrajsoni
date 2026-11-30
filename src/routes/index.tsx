@@ -7,6 +7,8 @@ const profileImg = profileAsset.url;
 
 export const Route = createFileRoute("/")({
   head: () => ({
+    <script src="https://cdn.botpress.cloud/webchat/v5.0/inject.js"></script>
+<script src="https://files.bpcontent.cloud/2026/10/03/05/20261003050742-PVX0RJ8E.js" defer></script>
     meta: [
       { title: "Yuvraj Soni — B.Tech 1st Year Portfolio" },
       {
