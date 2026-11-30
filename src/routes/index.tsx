@@ -35,6 +35,28 @@ function Index() {
   const [powering, setPowering] = useState(false);
   const armed = useRef(false);
 
+  // Load the Botpress chatbot scripts once when the page mounts.
+  useEffect(() => {
+    const injectScriptId = "botpress-webchat-inject";
+    const configScriptId = "botpress-webchat-config";
+
+    if (!document.getElementById(injectScriptId)) {
+      const injectScript = document.createElement("script");
+      injectScript.id = injectScriptId;
+      injectScript.src = "https://cdn.botpress.cloud/webchat/v5.0/inject.js";
+      injectScript.async = true;
+      document.body.appendChild(injectScript);
+    }
+
+    if (!document.getElementById(configScriptId)) {
+      const configScript = document.createElement("script");
+      configScript.id = configScriptId;
+      configScript.src = "https://files.bpcontent.cloud/2026/10/03/05/20261003050742-PVX0RJ8E.js";
+      configScript.defer = true;
+      document.body.appendChild(configScript);
+    }
+  }, []);
+
   useEffect(() => {
     if (powering) return;
     const onScroll = () => {
