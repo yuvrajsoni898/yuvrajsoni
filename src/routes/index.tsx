@@ -258,12 +258,40 @@ function Index() {
             <span className="h-px flex-1 bg-gradient-to-r from-glow/40 to-transparent" />
           </div>
           <div className="max-w-3xl border-y border-glow/20 py-8 sm:py-10">
-            <p className="text-xl font-medium text-aqua">A space for the wins ahead.</p>
+            <p className="text-xl font-medium text-aqua">How I’m building my achievement story</p>
             <p className="mt-3 max-w-2xl leading-relaxed text-foam/70">
-              I’m building my skills one project at a time. Verified projects,
-              certificates, awards, and event milestones will be added here as I earn
-              them.
+              I’m at the start of my B.Tech journey, focusing on steady learning and
+              turning new ideas into practical work. I’ll share verified milestones here
+              as they happen.
             </p>
+            <div className="mt-7 grid gap-5 sm:grid-cols-3">
+              {[
+                {
+                  step: "01",
+                  title: "Learn",
+                  text: "Strengthen my programming and problem-solving foundations.",
+                },
+                {
+                  step: "02",
+                  title: "Build",
+                  text: "Turn what I learn into useful projects and experiences.",
+                },
+                {
+                  step: "03",
+                  title: "Share",
+                  text: "Add completed projects, certificates, awards, and event results.",
+                },
+              ].map((item) => (
+                <div key={item.step} className="border-t border-glow/20 pt-4">
+                  <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-glow">
+                    {item.step} / {item.title}
+                  </p>
+                  <p className="mt-2 text-sm leading-relaxed text-foam/65">
+                    {item.text}
+                  </p>
+                </div>
+              ))}
+            </div>
           </div>
         </section>
 
